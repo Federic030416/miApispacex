@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Federico",
+    "Apellido": "Rodriguez",
+    "Dni": "1076241853",
+    "Email": "federicor235@gmial.com",
+    "Edad": 20,
+    "Ciudad": "Cogua",
+    "Pais": "Colombia",
+    "Direccion": "Zipaquira",
+    "Productos": [
+      "Controles,mouse"
+    ]
+  }
+]
